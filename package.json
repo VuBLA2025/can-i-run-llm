@@ -1,19 +1,19 @@
 {
   "name": "can-i-run-llm",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check if your GPU or Apple Silicon Mac can run any HuggingFace LLM — exact GQA/MLA KV-cache VRAM & MoE tok/s in terminal, powered by aipick.tech",
   "type": "module",
   "license": "MIT",
   "homepage": "https://aipick.tech",
   "repository": {
     "type": "git",
-    "url": "https://github.com/VuBLA2025/can-i-run-llm.git"
+    "url": "git+https://github.com/VuBLA2025/can-i-run-llm.git"
   },
   "bugs": {
     "url": "https://github.com/VuBLA2025/can-i-run-llm/issues"
   },
   "bin": {
-    "can-i-run-llm": "./dist/cli.js"
+    "can-i-run-llm": "dist/cli.js"
   },
   "files": [
     "dist",
