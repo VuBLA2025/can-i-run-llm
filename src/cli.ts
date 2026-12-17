@@ -176,7 +176,14 @@ async function run() {
   console.log(`\n${C.bold}Quick Launch (${bestRow.quant}):${C.reset}`);
   console.log(`  Ollama:    ${C.cyan}${bestRow.ollamaCmd}${C.reset}`);
   console.log(`  llama.cpp: ${C.cyan}${bestRow.llamaCmd}${C.reset}`);
-  console.log(`\n${C.dim}Full GPU comparison, cloud GPU prices & API radar → ${webUrl}${C.reset}\n`);
+  if (bestRow.status === 'oom' || bestRow.status === 'offload') {
+    console.log(
+      `\n${C.yellow}VRAM Tip:${C.reset} Try ${C.cyan}--kv Q8_0${C.reset} (cuts KV cache ~50%), lower ${C.cyan}--ctx${C.reset}, or compare cloud GPUs & serverless APIs:`
+    );
+    console.log(`  ${C.cyan}${webUrl}${C.reset}\n`);
+  } else {
+    console.log(`\n${C.dim}Full GPU comparison, cloud GPU prices & API radar → ${webUrl}${C.reset}\n`);
+  }
 }
 
 function isDirectCliExecution(): boolean {
