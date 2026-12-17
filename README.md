@@ -6,26 +6,26 @@ Unlike naive `params * 0.7` estimators, `can-i-run-llm` reads real transformer a
 
 ## Quick Start (Zero Install)
 
-Run directly from GitHub right now (Node.js 20+):
+Run directly with Node.js 20+:
 
 ```bash
 # Auto-detect your local GPU / Apple Silicon & show best-fitting models
-npx github:VuBLA2025/can-i-run-llm
+npx can-i-run-llm
 
 # Check a specific model across IQ4_XS .. BF16
-npx github:VuBLA2025/can-i-run-llm qwen3-32b
+npx can-i-run-llm qwen3-32b
 
 # Inspect ANY HuggingFace repo or GGUF live (auto-resolves base config.json)
-npx github:VuBLA2025/can-i-run-llm unsloth/Qwen3-14B-GGUF --ctx 32k --kv Q8_0
+npx can-i-run-llm unsloth/Qwen3-14B-GGUF --ctx 32k --kv Q8_0
 
 # Simulate target hardware before buying a GPU or Mac
-npx github:VuBLA2025/can-i-run-llm deepseek-r1-671b --gpu m3-ultra-192 --kv Q8_0
+npx can-i-run-llm deepseek-r1-671b --gpu m3-ultra-192 --kv Q8_0
 ```
 
-Once published to npmjs:
+Or run straight from GitHub without npm:
 
 ```bash
-npx can-i-run-llm Qwen/Qwen3-30B-A3B
+npx github:VuBLA2025/can-i-run-llm Qwen/Qwen3-30B-A3B
 ```
 
 ## Example Output
