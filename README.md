@@ -64,6 +64,8 @@ Full GPU comparison, cloud GPU prices & API radar → https://aipick.tech/vram/q
 - Interactive VRAM & Cloud GPU Picker: [https://aipick.tech](https://aipick.tech)
 - All 840+ Model × GPU VRAM Matrices: [https://aipick.tech/vram](https://aipick.tech/vram)
 - Live Multi-Provider OpenRouter API Price Radar: [https://aipick.tech/#api-radar](https://aipick.tech/#api-radar)
+- Open 2026 AI Creator & LLM Cost Benchmarks (GitHub Pages): [https://vubla2025.github.io/ai-creator-llm-cost-benchmarks/](https://vubla2025.github.io/ai-creator-llm-cost-benchmarks/)
+- Free Browser AI Video, Voiceover & SEO Calculators: [https://tools.bla.io.vn/](https://tools.bla.io.vn/)
 - Public JSON API & `llms.txt`: [https://aipick.tech/llms.txt](https://aipick.tech/llms.txt)
 
 ## License
