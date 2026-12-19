@@ -63,6 +63,7 @@ Full GPU comparison, cloud GPU prices & API radar → https://aipick.tech/vram/q
 
 - Interactive VRAM & Cloud GPU Picker: [https://aipick.tech](https://aipick.tech)
 - All 840+ Model × GPU VRAM Matrices: [https://aipick.tech/vram](https://aipick.tech/vram)
+- Best LLMs for 24GB GPUs (RTX 4090 / RTX 3090 Guide): [https://aipick.tech/pick/best-llm-for-24gb-rtx-4090-3090](https://aipick.tech/pick/best-llm-for-24gb-rtx-4090-3090)
 - Live Multi-Provider OpenRouter API Price Radar: [https://aipick.tech/#api-radar](https://aipick.tech/#api-radar)
 - Open 2026 AI Creator & LLM Cost Benchmarks (GitHub Pages): [https://vubla2025.github.io/ai-creator-llm-cost-benchmarks/](https://vubla2025.github.io/ai-creator-llm-cost-benchmarks/)
 - Free Browser AI Video, Voiceover & SEO Calculators: [https://tools.bla.io.vn/](https://tools.bla.io.vn/)
